@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sameer Management | All-in-One Creator Support</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons Script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom basic styles -->
+    <style>
+        body {
+            font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+        ::selection {
+            background-color: rgba(99, 102, 241, 0.3); /* indigo-500/30 */
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <span class="font-bold text-xl tracking-tight">Sameer <span class="text-indigo-400 font-normal">Management</span></span>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#home" class="hover:text-indigo-400 transition-colors">Home</a>
+                    <a href="#about" class="hover:text-indigo-400 transition-colors">About Me</a>
+                    <a href="#services" class="hover:text-indigo-400 transition-colors">What I Do</a>
+                    <a href="#process" class="hover:text-indigo-400 transition-colors">How We Work</a>
+                    <a href="#contact" class="text-indigo-400 hover:text-indigo-300 transition-colors">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-300 hover:text-white">
+                    <i data-lucide="menu" id="menu-icon-open"></i>
+                    <i data-lucide="x" id="menu-icon-close" class="hidden"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 p-4 space-y-4 shadow-xl">
+            <a href="#home" class="mobile-link block py-2 text-slate-300">Home</a>
+            <a href="#about" class="mobile-link block py-2 text-slate-300">About Me</a>
+            <a href="#services" class="mobile-link block py-2 text-slate-300">What I Do</a>
+            <a href="#contact" class="mobile-link block py-2 font-medium text-indigo-400">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 mb-8 rounded-full bg-slate-900 border border-slate-800 text-slate-300 text-sm font-medium">
+                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                Available for creators
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight leading-tight">
+                You Create Content. <br class="hidden md:block" />
+                <span class="text-indigo-400">I Manage Everything Else.</span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-xl mb-10 leading-relaxed">
+                Hi, I'm Sameer. I help YouTubers, Gaming Creators, and Discord Communities by managing their daily work professionally so they can create without stress.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="px-8 py-4 bg-indigo-600 hover:bg-indigo-700 rounded-xl font-bold transition-all flex items-center justify-center gap-2">
+                    Let's Talk <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </a>
+                <a href="#services" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 rounded-xl font-medium transition-all flex items-center justify-center text-slate-200">
+                    See What I Do
+                </a>
+            </div>
+            
+            <!-- Trust Points -->
+            <div class="flex flex-wrap justify-center gap-6 md:gap-12 mt-16 pt-10 border-t border-slate-800/50">
+                <div class="flex items-center gap-3 text-slate-300">
+                    <i data-lucide="zap" class="w-5 h-5 text-yellow-400"></i>
+                    <span class="font-medium">Fast Communication</span>
+                </div>
+                <div class="flex items-center gap-3 text-slate-300">
+                    <i data-lucide="user-check" class="w-5 h-5 text-green-400"></i>
+                    <span class="font-medium">Professional Handling</span>
+                </div>
+                <div class="flex items-center gap-3 text-slate-300">
+                    <i data-lucide="coffee" class="w-5 h-5 text-orange-400"></i>
+                    <span class="font-medium">Stress-Free Workflow</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-slate-900/40">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 md:p-12 shadow-lg">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6 text-white">Who Am I?</h2>
+                        <p class="text-slate-300 text-lg leading-relaxed mb-6">
+                            My name is Sameer. I am a professional Creator & Community Manager who helps YouTubers and gaming creators manage their daily work smoothly.
+                        </p>
+                        <p class="text-slate-400 leading-relaxed mb-8">
+                            I work like an all-in-one support system for creators. I handle creator communication, organize recordings, manage Discord communities, reply to emails, and support creators with their entire content workflow.
+                        </p>
+                    </div>
+                    <div class="bg-slate-950 p-8 rounded-2xl border border-slate-800">
+                        <h3 class="text-xl font-semibold mb-6 text-indigo-400">My Main Focus:</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-3 text-slate-300 font-medium">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0"></i> Professional Management
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-300 font-medium">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0"></i> Fast Communication
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-300 font-medium">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0"></i> Smart Problem Solving
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-300 font-medium">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0"></i> Active Community Handling
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-300 font-medium">
+                                <i data-lucide="check-circle-2" class="w-5 h-5 text-indigo-500 shrink-0"></i> Better Organization
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">What I Manage For You</h2>
+                <p class="text-slate-400 text-lg">Everything you need to keep your channel running smoothly.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-slate-900/50 p-8 rounded-3xl border border-slate-800 hover:bg-slate-800/50 transition-colors">
+                    <div class="mb-6 bg-slate-950 w-16 h-16 rounded-2xl flex items-center justify-center border border-slate-800 shadow-inner">
+                        <i data-lucide="youtube" class="w-8 h-8 text-red-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white">YouTube Management</h3>
+                    <ul class="space-y-3">
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Content Planning</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Upload Scheduling</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Creator Coordination</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Team Communication</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-900/50 p-8 rounded-3xl border border-slate-800 hover:bg-slate-800/50 transition-colors">
+                    <div class="mb-6 bg-slate-950 w-16 h-16 rounded-2xl flex items-center justify-center border border-slate-800 shadow-inner">
+                        <i data-lucide="mail" class="w-8 h-8 text-blue-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white">Email Management</h3>
+                    <ul class="space-y-3">
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Professional Handling</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Business Communication</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Organizing Important Emails</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Sponsorship Filtering</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-900/50 p-8 rounded-3xl border border-slate-800 hover:bg-slate-800/50 transition-colors">
+                    <div class="mb-6 bg-slate-950 w-16 h-16 rounded-2xl flex items-center justify-center border border-slate-800 shadow-inner">
+                        <i data-lucide="message-square" class="w-8 h-8 text-indigo-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white">Discord Management</h3>
+                    <ul class="space-y-3">
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Full Server Management</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Moderation Support</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Event Planning</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Community Engagement</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-slate-900/50 p-8 rounded-3xl border border-slate-800 hover:bg-slate-800/50 transition-colors">
+                    <div class="mb-6 bg-slate-950 w-16 h-16 rounded-2xl flex items-center justify-center border border-slate-800 shadow-inner">
+                        <i data-lucide="video" class="w-8 h-8 text-green-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-white">Recording Management</h3>
+                    <ul class="space-y-3">
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Organizing Sessions</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Managing Team Members</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Coordinating Players</li>
+                        <li class="text-slate-400 text-sm flex items-start gap-2"><span class="text-indigo-500 mt-1">•</span> Recording Support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-24 bg-slate-900/40">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">How We Work</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800">
+                    <div class="text-indigo-500 font-bold mb-4">Step 1</div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Say Hello</h3>
+                    <p class="text-slate-400 leading-relaxed">You contact me and explain your current work and what you need help with.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800">
+                    <div class="text-indigo-500 font-bold mb-4">Step 2</div>
+                    <h3 class="text-xl font-bold mb-3 text-white">The Plan</h3>
+                    <p class="text-slate-400 leading-relaxed">I understand your needs and create a proper, personalized management plan.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800">
+                    <div class="text-indigo-500 font-bold mb-4">Step 3</div>
+                    <h3 class="text-xl font-bold mb-3 text-white">Let's Work</h3>
+                    <p class="text-slate-400 leading-relaxed">I professionally manage your content, Discord, recordings, and daily activities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Interested in working together?</h2>
+            <p class="text-slate-400 text-lg mb-12">Let’s grow your content and community professionally. Reach out to me below!</p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-6 max-w-2xl mx-auto">
+                <!-- Email Contact -->
+                <a href="mailto:sameereditor35@gmail.com" class="flex-1 bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-800/80 transition-all flex flex-col items-center gap-4 group cursor-pointer">
+                    <div class="w-12 h-12 bg-indigo-500/10 text-indigo-400 rounded-full flex items-center justify-center group-hover:bg-indigo-500 group-hover:text-white transition-colors">
+                        <i data-lucide="mail" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-slate-400 text-sm mb-1">Email Me</p>
+                        <p class="font-medium text-white break-all">sameereditor35@gmail.com</p>
+                    </div>
+                </a>
+
+                <!-- Discord Contact -->
+                <div id="discord-btn" class="flex-1 bg-slate-900 p-6 rounded-2xl border border-slate-800 hover:border-indigo-500/50 hover:bg-slate-800/80 transition-all flex flex-col items-center gap-4 group cursor-pointer">
+                    <div class="w-12 h-12 bg-[#5865F2]/10 text-[#5865F2] rounded-full flex items-center justify-center group-hover:bg-[#5865F2] group-hover:text-white transition-colors">
+                        <i data-lucide="message-square" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-slate-400 text-sm mb-1">Add Discord (Click to Copy)</p>
+                        <p class="font-medium text-white">sameeryt123</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-800 text-center px-4 bg-slate-950 flex flex-col items-center gap-4">
+        <p class="text-slate-500 text-sm">
+            © <span id="current-year"></span> Sameer Management. All Rights Reserved.
+        </p>
+        <a href="https://manager-s.github.io/Portfolio/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-xs font-medium text-slate-400 hover:text-white hover:border-indigo-500/50 transition-all group">
+            Main Studio
+            <i data-lucide="external-link" class="w-3 h-3 text-slate-500 group-hover:text-indigo-400 transition-colors"></i>
+        </a>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Set Current Year in Footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMenu);
+
+        // Close menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+
+        // Copy Discord ID to Clipboard Logic
+        const discordBtn = document.getElementById('discord-btn');
+        discordBtn.addEventListener('click', () => {
+            navigator.clipboard.writeText('sameeryt123').then(() => {
+                alert('Discord ID copied to clipboard!');
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        });
+    </script>
+</body>
+</html>
